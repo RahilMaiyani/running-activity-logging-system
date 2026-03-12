@@ -1,0 +1,82 @@
+﻿@model RunningTracker.Models.RunningPlan
+
+<div class="container mt-4 d-flex justify-content-center">
+
+    <div style="width:700px;">
+
+        <h2 class="mb-4 text-primary fw-bold text-center">Weekly Running Plan</h2>
+
+        <div class="card shadow-sm border-0 p-4">
+
+            <form method="post" asp-action="Save">
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+                        <label>Monday</label>
+                        <input asp-for="Monday" class="form-control" />
+                        <input asp-for="MondayNote" class="form-control mt-1" placeholder="Note (optional)" />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Tuesday</label>
+                        <input asp-for="Tuesday" class="form-control" />
+                        <input asp-for="TuesdayNote" class="form-control mt-1" placeholder="Note" />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Wednesday</label>
+                        <input asp-for="Wednesday" class="form-control" />
+                        <input asp-for="WednesdayNote" class="form-control mt-1" placeholder="Note" />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Thursday</label>
+                        <input asp-for="Thursday" class="form-control" />
+                        <input asp-for="ThursdayNote" class="form-control mt-1" placeholder="Note" />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Friday</label>
+                        <input asp-for="Friday" class="form-control" />
+                        <input asp-for="FridayNote" class="form-control mt-1" placeholder="Note" />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Saturday</label>
+                        <input asp-for="Saturday" class="form-control" />
+                        <input asp-for="SaturdayNote" class="form-control mt-1" placeholder="Note" />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label>Sunday</label>
+                        <input asp-for="Sunday" class="form-control" />
+                        <input asp-for="SundayNote" class="form-control mt-1" placeholder="Note" />
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-3">
+
+                    <button class="btn btn-primary px-4">
+                        Save Plan
+                    </button>
+
+                    @if (Model.PlanId != 0)
+                    {
+                        <button class="btn btn-outline-danger px-4 ms-2"
+                                formaction="/Plan/Delete"
+                                formmethod="post">
+                            Remove Plan
+                        </button>
+                    }
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

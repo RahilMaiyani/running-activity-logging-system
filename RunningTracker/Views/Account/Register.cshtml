@@ -1,0 +1,76 @@
+﻿@model RunningTracker.Models.User
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+
+	<div class="card shadow-lg p-4" style="width:400px;border-radius:12px;border:none;">
+
+		<div class="text-center mb-4">
+
+			<h3 class="fw-bold">Running Activity Logger</h3>
+			<p class="text-muted">Track and analyze your running workouts</p>
+
+			<p class="text-muted mb-0">Create your account</p>
+
+		</div>
+
+		<form method="post">
+
+			<div class="mb-3">
+
+				<label class="form-label fw-semibold">Username</label>
+
+				<input asp-for="Username"
+					   class="form-control form-control-lg"
+					   placeholder="Enter username"
+					   style="border-radius:8px;"
+					   required />
+
+			</div>
+
+			<div class="mb-3">
+
+				<label class="form-label fw-semibold">Email</label>
+
+				<input asp-for="Email"
+					   class="form-control form-control-lg"
+					   placeholder="Enter email"
+					   style="border-radius:8px;"
+					   required />
+
+			</div>
+
+			<div class="mb-3">
+
+				<label class="form-label fw-semibold">Password</label>
+
+				<input asp-for="Password"
+					   type="password"
+					   class="form-control form-control-lg"
+					   placeholder="Enter password"
+					   style="border-radius:8px;"
+					   required />
+
+			</div>
+
+			<button class="btn btn-success w-100 py-2 fw-semibold"
+					style="border-radius:8px;">
+
+				Register
+
+			</button>
+
+		</form>
+
+		<div class="text-center mt-3">
+
+			<span class="text-muted">Already have an account?</span>
+
+			<a href="/Account/Login" class="fw-semibold text-decoration-none">
+				Login
+			</a>
+
+		</div>
+
+	</div>
+
+</div>

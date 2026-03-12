@@ -1,0 +1,26 @@
+﻿@model string
+
+@if (Model == "Easy Run")
+{
+    <span class="badge bg-success">Easy Run</span>
+}
+else if (Model == "Tempo")
+{
+    <span class="badge bg-warning text-dark">Tempo</span>
+}
+else if (Model == "Interval")
+{
+    <span class="badge text-white" style="background:#6f42c1;">Interval</span>
+}
+else if (Model == "Race")
+{
+    <span class="badge bg-danger">Race</span>
+}
+else if (Model == "Long Run")
+{
+    <span class="badge bg-primary">Long Run</span>
+}
+else
+{
+    <span class="badge bg-secondary">@Model</span>
+}

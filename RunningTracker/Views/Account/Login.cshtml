@@ -1,0 +1,70 @@
+﻿@model RunningTracker.Models.LoginViewModel
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+
+    <div class="card shadow-lg p-4" style="width: 380px; border-radius:12px;">
+
+        <div class="text-center mb-3">
+
+            <h3 class="fw-bold">Running Activity Logger</h3>
+            <p class="text-muted">Track and analyze your running workouts</p>
+
+            <p class="text-muted mb-0">Login to your account</p>
+
+        </div>
+
+        <form method="post">
+
+            <div class="mb-3">
+
+                <label class="form-label">Username</label>
+
+                <input name="Username"
+                       class="form-control form-control-lg"
+                       placeholder="Enter username"
+                       required />
+
+            </div>
+
+            <div class="mb-3">
+
+                <label class="form-label">Password</label>
+
+                <input name="Password"
+                       type="password"
+                       class="form-control form-control-lg"
+                       placeholder="Enter password"
+                       required />
+
+            </div>
+
+            <button class="btn btn-primary w-100 mb-3">
+
+                Login
+
+            </button>
+
+        </form>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert alert-danger text-center p-2">
+                @ViewBag.Error
+            </div>
+        }
+
+        <div class="text-center mt-2">
+
+            <span class="text-muted">Don't have an account?</span>
+
+            <a href="/Account/Register" class="fw-semibold">
+
+                Register
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>

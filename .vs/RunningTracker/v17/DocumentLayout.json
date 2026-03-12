@@ -1,0 +1,409 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "R:\\Dotnet\\RunningTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\views\\plan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\views\\plan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\controllers\\plancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\controllers\\plancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\models\\runningplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\models\\runningplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\controllers\\goalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\controllers\\goalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\views\\goal\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\views\\goal\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\views\\runs\\all.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\views\\runs\\all.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\models\\weeklygoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\models\\weeklygoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\controllers\\runscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\controllers\\runscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\views\\runs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\views\\runs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\runningtracker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\runningtracker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\migrations\\20260305140114_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\migrations\\20260305140114_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\migrations\\20260307111539_fixrunningplannotesnullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\migrations\\20260307111539_fixrunningplannotesnullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\migrations\\20260307110724_addrunningplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\migrations\\20260307110724_addrunningplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|r:\\dotnet\\runningtracker\\runningtracker\\migrations\\20260308075830_addweeklygoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF1CD71-5666-45F6-ABEE-B333896DDDF7}|RunningTracker\\RunningTracker.csproj|solutionrelative:runningtracker\\migrations\\20260308075830_addweeklygoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RunsController.cs",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Controllers\\RunsController.cs",
+              "RelativeDocumentMoniker": "RunningTracker\\Controllers\\RunsController.cs",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Controllers\\RunsController.cs",
+              "RelativeToolTip": "RunningTracker\\Controllers\\RunsController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAjwCYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:56:12.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "RunningTracker\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "RunningTracker\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:52:43.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User.cs",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Models\\User.cs",
+              "RelativeDocumentMoniker": "RunningTracker\\Models\\User.cs",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Models\\User.cs",
+              "RelativeToolTip": "RunningTracker\\Models\\User.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:50:40.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Plan\\Index.cshtml",
+              "RelativeDocumentMoniker": "RunningTracker\\Views\\Plan\\Index.cshtml",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Plan\\Index.cshtml",
+              "RelativeToolTip": "RunningTracker\\Views\\Plan\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwEYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T11:03:28.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlanController.cs",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Controllers\\PlanController.cs",
+              "RelativeDocumentMoniker": "RunningTracker\\Controllers\\PlanController.cs",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Controllers\\PlanController.cs",
+              "RelativeToolTip": "RunningTracker\\Controllers\\PlanController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:03:02.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "RunningTracker\\Views\\Account\\Profile.cshtml",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Account\\Profile.cshtml",
+              "RelativeToolTip": "RunningTracker\\Views\\Account\\Profile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T15:24:11.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "RunningTracker\\Views\\Account\\Login.cshtml",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "RunningTracker\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T13:56:52.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "RunningTracker\\Views\\Account\\Register.cshtml",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "RunningTracker\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T13:57:16.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RunningTracker\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RunningTracker\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAFkAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T13:43:09.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "All.cshtml",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Runs\\All.cshtml",
+              "RelativeDocumentMoniker": "RunningTracker\\Views\\Runs\\All.cshtml",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Runs\\All.cshtml",
+              "RelativeToolTip": "RunningTracker\\Views\\Runs\\All.cshtml",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAAI0AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T16:16:01.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WeeklyGoal.cs",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Models\\WeeklyGoal.cs",
+              "RelativeDocumentMoniker": "RunningTracker\\Models\\WeeklyGoal.cs",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Models\\WeeklyGoal.cs",
+              "RelativeToolTip": "RunningTracker\\Models\\WeeklyGoal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T07:57:33.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RunningPlan.cs",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Models\\RunningPlan.cs",
+              "RelativeDocumentMoniker": "RunningTracker\\Models\\RunningPlan.cs",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Models\\RunningPlan.cs",
+              "RelativeToolTip": "RunningTracker\\Models\\RunningPlan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:01:48.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Goal\\Index.cshtml",
+              "RelativeDocumentMoniker": "RunningTracker\\Views\\Goal\\Index.cshtml",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Goal\\Index.cshtml",
+              "RelativeToolTip": "RunningTracker\\Views\\Goal\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACIAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T08:06:05.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GoalController.cs",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Controllers\\GoalController.cs",
+              "RelativeDocumentMoniker": "RunningTracker\\Controllers\\GoalController.cs",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Controllers\\GoalController.cs",
+              "RelativeToolTip": "RunningTracker\\Controllers\\GoalController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAwCsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T08:05:22.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260308075830_AddWeeklyGoal.cs",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Migrations\\20260308075830_AddWeeklyGoal.cs",
+              "RelativeDocumentMoniker": "RunningTracker\\Migrations\\20260308075830_AddWeeklyGoal.cs",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Migrations\\20260308075830_AddWeeklyGoal.cs",
+              "RelativeToolTip": "RunningTracker\\Migrations\\20260308075830_AddWeeklyGoal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T07:58:30.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "RunningTracker\\Models\\LoginViewModel.cs",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "RunningTracker\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:51:04.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Runs\\Create.cshtml",
+              "RelativeDocumentMoniker": "RunningTracker\\Views\\Runs\\Create.cshtml",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Views\\Runs\\Create.cshtml",
+              "RelativeToolTip": "RunningTracker\\Views\\Runs\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T13:58:09.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260307111539_FixRunningPlanNotesNullable.cs",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Migrations\\20260307111539_FixRunningPlanNotesNullable.cs",
+              "RelativeDocumentMoniker": "RunningTracker\\Migrations\\20260307111539_FixRunningPlanNotesNullable.cs",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Migrations\\20260307111539_FixRunningPlanNotesNullable.cs",
+              "RelativeToolTip": "RunningTracker\\Migrations\\20260307111539_FixRunningPlanNotesNullable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:15:39.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260307110724_AddRunningPlan.cs",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Migrations\\20260307110724_AddRunningPlan.cs",
+              "RelativeDocumentMoniker": "RunningTracker\\Migrations\\20260307110724_AddRunningPlan.cs",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Migrations\\20260307110724_AddRunningPlan.cs",
+              "RelativeToolTip": "RunningTracker\\Migrations\\20260307110724_AddRunningPlan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:07:24.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "RunningTracker\\Controllers\\AccountController.cs",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "RunningTracker\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:55:16.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Program.cs",
+              "RelativeDocumentMoniker": "RunningTracker\\Program.cs",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Program.cs",
+              "RelativeToolTip": "RunningTracker\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:54:29.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\appsettings.json",
+              "RelativeDocumentMoniker": "RunningTracker\\appsettings.json",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\appsettings.json",
+              "RelativeToolTip": "RunningTracker\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-05T13:53:05.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260305140114_InitialCreate.cs",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Migrations\\20260305140114_InitialCreate.cs",
+              "RelativeDocumentMoniker": "RunningTracker\\Migrations\\20260305140114_InitialCreate.cs",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\Migrations\\20260305140114_InitialCreate.cs",
+              "RelativeToolTip": "RunningTracker\\Migrations\\20260305140114_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:01:14.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RunningTracker.csproj",
+              "DocumentMoniker": "R:\\Dotnet\\RunningTracker\\RunningTracker\\RunningTracker.csproj",
+              "RelativeDocumentMoniker": "RunningTracker\\RunningTracker.csproj",
+              "ToolTip": "R:\\Dotnet\\RunningTracker\\RunningTracker\\RunningTracker.csproj",
+              "RelativeToolTip": "RunningTracker\\RunningTracker.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-05T13:52:17.263Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

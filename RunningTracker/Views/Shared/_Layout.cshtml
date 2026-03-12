@@ -1,0 +1,136 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>@ViewData["Title"] - RunningTracker</title>
+
+	<link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+	<link rel="stylesheet" href="~/css/site.css" />
+
+	<style>
+
+		.navbar-modern {
+			background: rgba(33,37,41,0.95);
+			backdrop-filter: blur(6px);
+			border-bottom: 1px solid rgba(255,255,255,0.05);
+		}
+
+		.nav-pill {
+			padding: 6px 14px;
+			border-radius: 30px;
+			transition: all .2s;
+		}
+
+			.nav-pill:hover {
+				background: rgba(255,255,255,0.08);
+			}
+
+		.brand-icon {
+			font-weight: 700;
+			letter-spacing: .3px;
+		}
+
+	</style>
+
+</head>
+
+<body class="bg-light">
+
+	<header>
+
+		@if (User.Identity.IsAuthenticated)
+		{
+
+			<nav class="navbar navbar-expand-lg navbar-dark navbar-modern shadow-sm mb-4">
+
+				<div class="container">
+
+					<a class="navbar-brand fw-bold" asp-controller="Dashboard" asp-action="Index">
+						Running Activity Logger
+					</a>
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div class="collapse navbar-collapse" id="navMenu">
+
+						<ul class="navbar-nav me-auto gap-2">
+
+							<li class="nav-item">
+								<a class="nav-link @(ViewContext.RouteData.Values["controller"]?.ToString() == "Dashboard" ? "active" : "") nav-pill" asp-controller="Dashboard" asp-action="Index">
+									Dashboard
+								</a>
+							</li>
+
+							<li class="nav-item">
+								<a class="nav-link @(ViewContext.RouteData.Values["controller"]?.ToString() == "Runs" && ViewContext.RouteData.Values["action"]?.ToString() == "Create" ? "active" : "") nav-pill" asp-controller="Runs" asp-action="Create">
+									Add Run
+								</a>
+							</li>
+
+							<li class="nav-item">
+								<a class="nav-link @(ViewContext.RouteData.Values["controller"]?.ToString() == "Runs" && ViewContext.RouteData.Values["action"]?.ToString() == "All" ? "active" : "") nav-pill" asp-controller="Runs" asp-action="All">
+									Activities
+								</a>
+							</li>
+
+							<li class="nav-item">
+								<a class="nav-link @(ViewContext.RouteData.Values["controller"]?.ToString() == "Plan" ? "active" : "") nav-pill" asp-controller="Plan" asp-action="Index">
+									Plan
+								</a>
+							</li>
+
+						</ul>
+
+						<ul class="navbar-nav align-items-center gap-2">
+
+							<li class="nav-item">
+								<a class="nav-link @(ViewContext.RouteData.Values["controller"]?.ToString() == "Account" ? "active" : "") nav-pill" asp-controller="Account" asp-action="Profile">
+									Profile
+								</a>
+							</li>
+
+							<li class="nav-item">
+								<a class="btn btn-outline-danger btn-sm px-3"
+								   asp-controller="Account"
+								   asp-action="Logout">
+									Logout
+								</a>
+							</li>
+
+						</ul>
+
+					</div>
+
+				</div>
+
+			</nav>
+
+		}
+
+	</header>
+
+	<div class="container">
+
+		<main role="main">
+			@RenderBody()
+		</main>
+
+	</div>
+
+	<footer class="border-top text-muted mt-5 py-3">
+
+		<div class="container text-center">
+
+			Running Activity Logger © 2026
+
+		</div>
+
+	</footer>
+
+	<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

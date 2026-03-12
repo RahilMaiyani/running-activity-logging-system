@@ -1,0 +1,46 @@
+﻿@model RunningTracker.Models.User
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+
+	<div class="card shadow-lg p-4" style="width:420px;border-radius:12px;border:none;">
+
+		<div class="text-center mb-4">
+
+			<h3 class="fw-bold text-primary">User Profile</h3>
+
+		</div>
+
+		<div class="card-body">
+
+			<div class="mb-3">
+				<label class="form-label fw-semibold">Username</label>
+				<div class="form-control form-control-lg" style="border-radius:8px;">
+					@Model.Username
+				</div>
+			</div>
+
+			<div class="mb-3">
+				<label class="form-label fw-semibold">Email</label>
+				<div class="form-control form-control-lg" style="border-radius:8px;">
+					@Model.Email
+				</div>
+			</div>
+
+			<div class="mb-3">
+				<label class="form-label fw-semibold">Joined</label>
+				<div class="form-control form-control-lg" style="border-radius:8px;">
+					@Model.CreatedAt.ToShortDateString()
+				</div>
+			</div>
+
+			<div class="text-center">
+			<a class="btn btn-outline-danger" asp-controller="Account" asp-action="Logout">
+				Logout
+			</a>
+			</div>
+
+		</div>
+
+	</div>
+
+</div>

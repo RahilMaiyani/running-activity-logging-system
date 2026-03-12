@@ -1,0 +1,54 @@
+﻿@model RunningTracker.Models.Run
+
+<div class="container mt-4 d-flex justify-content-center">
+
+    <div style="width:500px;">
+
+        <h2 class="mb-4 text-primary fw-bold text-center">Add Run</h2>
+
+        <div class="card shadow-sm border-0 p-4">
+
+            <form method="post">
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Distance (km)</label>
+                    <input asp-for="Distance" class="form-control" placeholder="Distance (km)" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Duration (minutes)</label>
+                    <input asp-for="Duration" class="form-control" placeholder="Duration (minutes)" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Run Type</label>
+                    <select asp-for="RunType" class="form-control">
+                        <option>Easy Run</option>
+                        <option>Long Run</option>
+                        <option>Interval</option>
+                        <option>Tempo</option>
+                        <option>Race</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Run Date</label>
+                    <input asp-for="RunDate" type="date" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Notes</label>
+                    <textarea asp-for="Notes" class="form-control" placeholder="Add Note"></textarea>
+                </div>
+
+                <button class="btn btn-primary w-100">
+                    Save Run
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

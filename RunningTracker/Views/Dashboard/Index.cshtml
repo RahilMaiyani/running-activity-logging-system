@@ -1,0 +1,534 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container mt-4">
+
+    <div class="d-flex align-items-center mb-4">
+
+        <h2 class="text-primary fw-bold mb-0">
+            Dashboard
+        </h2>
+
+        <div class="ms-auto">
+
+            @if (ViewBag.Streak > 0)
+            {
+                <span class="badge rounded-pill bg-dark px-3 py-2 fs-5">
+                    🔥 @ViewBag.Streak Day Streak
+                </span>
+            }
+
+        </div>
+
+    </div>
+
+    <!-- OVERALL STATS -->
+
+    <div class="row text-center mb-4">
+
+        <div class="col-md-3">
+            <div class="card shadow-sm border-0">
+                <div class="card-body">
+                    <h6 class="text-muted">Total Runs</h6>
+                    <h3 class="fw-bold">@ViewBag.TotalRuns</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm border-0">
+                <div class="card-body">
+                    <h6 class="text-muted">Total Distance</h6>
+                    <h3 class="fw-bold">@ViewBag.TotalDistance km</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm border-0">
+                <div class="card-body">
+                    <h6 class="text-muted">Longest Run</h6>
+                    <h3 class="fw-bold">@ViewBag.LongestRun km</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm border-0">
+                <div class="card-body">
+                    <h6 class="text-muted">Fastest Pace</h6>
+                    @{
+                        double pace = Convert.ToDouble(ViewBag.FastestPace);
+                        int minutes = (int)Math.Floor(pace);
+                        int seconds = (int)Math.Round((pace - minutes) * 60);
+                    }
+                    <h3 class="fw-bold">
+                        @minutes:@seconds.ToString("D2") min/km
+                    </h3>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    @if (ViewBag.WeeklyGoal != null)
+    {
+        <h4 class="mt-4">Weekly Goal</h4>
+
+        <div class="card shadow-sm border-0 mb-4">
+            <div class="card-body">
+
+                @{
+                    double goal = ViewBag.WeeklyGoal.DistanceGoal;
+                    double progress = ViewBag.WeekDistanceProgress;
+                    double percent = goal > 0 ? Math.Min(100, (progress / goal) * 100) : 0;
+                }
+
+                <h6>@progress km / @goal km</h6>
+
+                <div class="progress mt-2" style="height:18px;">
+                    <div class="progress-bar bg-success"
+                         style="width:@percent%">
+                    </div>
+                </div>
+
+                <div class="text-end mt-3">
+
+                    <a class="btn btn-sm btn-outline-primary"
+                       asp-controller="Goal"
+                       asp-action="Index">
+                        Edit Goal
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="text-center mb-4">
+
+            <a class="btn btn-outline-success"
+               asp-controller="Goal"
+               asp-action="Index">
+                Set Weekly Goal
+            </a>
+
+        </div>
+    }
+
+    @if (ViewBag.Plan != null){
+        <h4 class="mt-4 mb-3">Weekly Plan</h4>
+
+    <div style="display:grid; grid-template-columns: repeat(7, 1fr); gap:15px;">
+
+        @{
+            var plan = ViewBag.Plan;
+            var today = ViewBag.Today;
+        }
+
+        @foreach (var day in new[] { "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday" })
+        {
+            var run = plan?.GetType().GetProperty(day)?.GetValue(plan);
+            var note = plan?.GetType().GetProperty(day + "Note")?.GetValue(plan);
+
+            bool isToday = today == day;
+
+        <div>
+
+            <div class="card h-100 shadow-sm border-0 @(isToday ? "border border-primary border-4 shadow-lg bg-light" : "")"
+                 style="@(isToday ? "outline:3px solid #0d6efd; transform:scale(1.03);" : ""); transition:all 0.2s; min-height:110px;">
+
+                <div class="card-body text-center p-3">
+
+                    <div class="fw-bold mb-1 @(isToday ? "text-primary" : "")">
+                        @day
+                    </div>
+
+                    <div class="fw-semibold">
+                        @run
+                    </div>
+
+                    @if (note != null && note.ToString() != "")
+                    {
+                        <small class="text-muted d-block mt-1">
+                            @note
+                        </small>
+                    }
+
+                </div>
+
+            </div>
+
+        </div>
+        }
+
+    </div>
+    }
+
+
+    <h4 class="mt-4 mb-3">Running Activity (Last 12 Weeks)</h4>
+
+    <div style="display:flex; gap:10px;">
+
+        <!-- DAY LABELS -->
+
+        <div style="display:grid; grid-template-rows: repeat(7, 1fr); gap:5px; font-size:12px; color:#666;">
+
+            <div>Mon</div>
+            <div>Tue</div>
+            <div>Wed</div>
+            <div>Thu</div>
+            <div>Fri</div>
+            <div>Sat</div>
+            <div>Sun</div>
+
+        </div>
+
+
+        <!-- HEATMAP GRID -->
+
+        <div style="display:grid; grid-template-columns: repeat(12,1fr); gap:15px;">
+
+            @{
+                var heatmap = (IEnumerable<dynamic>)ViewBag.Heatmap;
+
+                var start = DateTime.UtcNow.Date.AddDays(-83); // 12 weeks including today
+            }
+
+            @for (int week = 0; week < 12; week++)
+            {
+
+                <div style="display:grid; grid-template-rows: repeat(7,1fr); gap:5px;">
+
+                    @for (int day = 0; day < 7; day++)
+                    {
+
+                        var date = start.AddDays((week * 7) + day);
+
+                        var entry = heatmap.FirstOrDefault(x => x.Date == date);
+
+                        double dist = entry != null ? (double)entry.Distance : 0;
+
+                        bool race = entry != null ? (bool)entry.HasRace : false;
+
+                        string color;
+
+                        if (race)
+                        {
+                            color = "#dc3545"; // race = red
+                        }
+                        else
+                        {
+                            color =
+                            dist == 0 ? "#ebedf0" :
+                            dist < 2 ? "#dcfce7" :
+                            dist < 5 ? "#86efac" :
+                            dist < 8 ? "#4ade80" :
+                            dist < 12 ? "#22c55e" :
+                            dist < 18 ? "#16a34a" :
+                            "#14532d";
+                        }
+
+                        <div title="@date.ToShortDateString() - @dist km"
+                             style="width:16px;height:16px;border-radius:3px;background:@color;">
+                        </div>
+
+                    }
+
+                </div>
+
+            }
+
+        </div>
+
+    </div>
+
+
+    <!-- PERIOD PILLS -->
+
+    <ul class="nav nav-pills mb-3 mt-4" id="periodTabs">
+
+        <li class="nav-item">
+            <button class="nav-link active" onclick="showStats(event,'week')">
+                Week
+            </button>
+        </li>
+
+        <li class="nav-item">
+            <button class="nav-link" onclick="showStats(event,'month')">
+                Month
+            </button>
+        </li>
+
+        <li class="nav-item">
+            <button class="nav-link" onclick="showStats(event,'year')">
+                Year
+            </button>
+        </li>
+
+    </ul>
+
+        
+
+
+    <!-- WEEK STATS -->
+
+    <div id="weekStats">
+
+        <div class="row text-center mb-4">
+
+            <div class="col-md-3">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h6 class="text-muted">Total Distance</h6>
+                        <h3 class="fw-bold">@ViewBag.WeekDistance km</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h6 class="text-muted">Activities</h6>
+                        <h3 class="fw-bold">@ViewBag.WeekRuns</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h6 class="text-muted">Total Time</h6>
+                        <h3 class="fw-bold">@ViewBag.WeekTime min</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h6 class="text-muted">Avg Pace</h6>
+                        @{
+                            double pace1 = Convert.ToDouble(ViewBag.WeekAvgPace);
+                            int minutes1 = (int)Math.Floor(pace1);
+                            int seconds1 = (int)Math.Round((pace1 - minutes1) * 60);
+                        }
+                        <h3 class="fw-bold">
+                            @minutes1:@seconds1.ToString("D2") min/km
+                        </h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- MONTH STATS -->
+
+    <div id="monthStats" style="display:none">
+
+        <div class="row text-center mb-4">
+
+            <div class="col-md-3">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h6 class="text-muted">Total Distance</h6>
+                        <h3 class="fw-bold">@ViewBag.MonthDistance km</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h6 class="text-muted">Activities</h6>
+                        <h3 class="fw-bold">@ViewBag.MonthRuns</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h6 class="text-muted">Total Time</h6>
+                        <h3 class="fw-bold">@ViewBag.MonthTime min</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h6 class="text-muted">Avg Pace</h6>
+                        @{
+                            double pace2 = Convert.ToDouble(ViewBag.MonthAvgPace);
+                            int minutes2 = (int)Math.Floor(pace2);
+                            int seconds2 = (int)Math.Round((pace2 - minutes2) * 60);
+                        }
+                        <h3 class="fw-bold">
+                            @minutes2:@seconds2.ToString("D2") min/km
+                        </h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- YEAR STATS -->
+
+    <div id="yearStats" style="display:none">
+
+        <div class="row text-center mb-4">
+
+            <div class="col-md-3">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h6 class="text-muted">Total Distance</h6>
+                        <h3 class="fw-bold">@ViewBag.YearDistance km</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h6 class="text-muted">Activities</h6>
+                        <h3 class="fw-bold">@ViewBag.YearRuns</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h6 class="text-muted">Total Time</h6>
+                        <h3 class="fw-bold">@ViewBag.YearTime min</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h6 class="text-muted">Avg Pace</h6>
+                        @{
+                            double pace3 = Convert.ToDouble(ViewBag.YearAvgPace);
+                            int minutes3 = (int)Math.Floor(pace3);
+                            int seconds3 = (int)Math.Round((pace3 - minutes3) * 60);
+                        }
+                        <h3 class="fw-bold">
+                            @minutes3:@seconds3.ToString("D2") min/km
+                        </h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ADD RUN BUTTON -->
+
+    <div class="text-center mb-4">
+
+        <a class="btn btn-success px-4" href="/Runs/Create">
+            Add Run
+        </a>
+        <a class="btn btn-success px-4" asp-controller="Plan" asp-action="Index">
+            Edit Plan
+        </a>
+
+    </div>
+
+
+
+    <!-- RECENT ACTIVITIES -->
+    @if (ViewBag.RecentRuns != null && ViewBag.RecentRuns.Count > 0)
+    {
+
+        <h4 class="mb-3 fw-semibold">Recent Activities</h4>
+
+        <div class="row">
+
+            @foreach (var run in ViewBag.RecentRuns)
+            {
+
+                <div class="col-md-4">
+
+                    <div class="card shadow-sm border-0 mb-3">
+
+                        <div class="card-body">
+
+                            <h5 class="fw-bold">@run.Distance km - @run.Duration min</h5>
+
+                            @await Html.PartialAsync("_RunTypeBadge", (string)run.RunType)
+
+                            <p class="text-muted">@run.RunDate.ToShortDateString()</p>
+
+                            <a class="btn btn-sm btn-primary"
+                               href="/Runs/Details/@run.RunId">
+                                View
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            }
+
+        </div>
+
+
+        <div class="text-center">
+
+            <a class="btn btn-outline-primary"
+               href="/Runs/All">
+                View All Activities
+            </a>
+
+        </div>
+
+    }
+
+    else
+    {
+
+        <div class="alert alert-info">
+            No activities yet. Add your first run.
+        </div>
+
+    }
+
+</div>
+
+
+<script>
+
+    function showStats(event, type)
+    {
+        document.getElementById("weekStats").style.display="none";
+        document.getElementById("monthStats").style.display="none";
+        document.getElementById("yearStats").style.display="none";
+
+        document.getElementById(type + "Stats").style.display="block";
+
+        let pills = document.querySelectorAll("#periodTabs .nav-link");
+
+        pills.forEach(p => p.classList.remove("active"));
+
+        event.target.classList.add("active");
+    }
+
+</script>

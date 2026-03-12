@@ -1,0 +1,50 @@
+﻿@model RunningTracker.Models.WeeklyGoal
+
+<div class="container mt-4 d-flex justify-content-center">
+
+    <div style="width:400px;">
+
+        <h2 class="mb-4 text-primary fw-bold text-center">
+            Weekly Distance Goal
+        </h2>
+
+        <div class="card shadow-sm border-0 p-4">
+
+            <form method="post" asp-action="Save">
+
+                <div class="mb-3">
+
+                    <label class="form-label fw-semibold">
+                        Goal Distance (km)
+                    </label>
+
+                    <input asp-for="DistanceGoal"
+                           class="form-control"
+                           placeholder="Example: 20" />
+
+                </div>
+
+                <div class="text-center">
+
+                    <button class="btn btn-success px-4">
+                        Save Goal
+                    </button>
+
+                    @if (Model.GoalId != 0)
+                    {
+                        <button class="btn btn-outline-danger px-4 ms-2"
+                                formaction="/Goal/Delete"
+                                formmethod="post">
+                            Remove Goal
+                        </button>
+                    }
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
